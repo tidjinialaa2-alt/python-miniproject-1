@@ -1,0 +1,11 @@
+# 🧪 Calculateur d'Isothermes d'Adsorption
+
+Outil Tkinter pour analyse d'expériences d'adsorption sur charbon actif (recherche doctorale génie chimique).
+
+## Fonctionnalités
+- Ajustement Langmuir/Freundlich avec R²
+- Chargement CSV (C_eq, q_eq)
+- Graphiques interactifs matplotlib
+- Export résultats
+
+## Installation
